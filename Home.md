@@ -2,10 +2,7 @@
 Frameworks
 * Angular2
 * JQuery
+* Bootstrap
+Dependency Management
+* NPM
 
-
-hello thisi is mine wiki
-Angular2
-JQuery
-
-hehehehee
