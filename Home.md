@@ -1,8 +1,8 @@
 ## Welcome to the DogShow wiki!
-Frameworks
+### Frameworks
 * Angular2
 * JQuery
 * Bootstrap
-# Dependency Management
+### Dependency Management
 * NPM
 
