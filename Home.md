@@ -3,6 +3,6 @@ Frameworks
 * Angular2
 * JQuery
 * Bootstrap
-Dependency Management
+# Dependency Management
 * NPM
 
